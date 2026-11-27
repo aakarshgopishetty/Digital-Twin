@@ -1,0 +1,19 @@
+{
+  "name": "digital-twin-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cybersecurity Digital Twin - backend (Express + Graphology)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "check": "node src/check.js",
+    "paths": "node src/pathsCheck.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "graphology": "^0.25.4"
+  }
+}
